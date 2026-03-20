@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Booth Simulator</title>
+    <link rel="stylesheet" href="btl.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Booth Algorithm Simulation</h2>
+
+    <div class="input-group">
+        <input type="number" id="bits" placeholder="Số bit">
+        <input type="number" id="M" placeholder="M">
+        <input type="number" id="Q" placeholder="Q">
+    </div>
+
+    <button onclick="runBooth()">Chạy mô phỏng</button>
+
+    <table id="table">
+        <tr>
+            <th>Step</th>
+            <th>A</th>
+            <th>Q</th>
+            <th>Q-1</th>
+            <th>Count</th>
+            <th>Action</th>
+        </tr>
+    </table>
+
+    <div id="result" class="result"></div>
+</div>
+
+<script src="btl.js"></script>
+</body>
+</html>
